@@ -26,7 +26,7 @@ INFO = [
     ("Focus", "Recon, vuln scanning, security tooling"),
     ("Stack", "Python, Nmap, sockets, threading"),
     ("Into", "Cyber law & where policy meets code"),
-    ("Built", "VulnScanner, port-scanner, subdomain-scanner"),
+    ("Built", "network-vuln-scanner, ransomware-recovery-sim"),
     ("Home", "Frisco, TX -> Austin, TX"),
     ("Contact", "linkedin.com/in/aayan-ehsan"),
 ]

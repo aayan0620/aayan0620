@@ -11,7 +11,7 @@ Hey, I'm Aayan. I study Informatics at UT Austin with a minor in Statistics & Da
 Most of my time outside class goes into cybersecurity. I like building the tools I'm learning about, because writing a scanner teaches you a lot more than running one. Lately I've also been getting into cyber law: who's responsible when systems fail, and how policy turns into real technical controls.
 
 - 🔐 Security Research Intern @ **Mobasi AI** (completed)
-- 🛰️ Built a small **recon toolkit**: port scanning, subdomain discovery and CVE flagging
+- 🛰️ Built a small **recon toolkit**: port scanning, subdomain discovery and network vulnerability scanning
 - ⚖️ Exploring **cyber law** and where security policy meets code
 - 🎓 UT Austin, B.S. Informatics '28 · Human-Centered Data Science
 
@@ -23,7 +23,9 @@ Most of my time outside class goes into cybersecurity. I like building the tools
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[VulnScanner](https://github.com/aayan0620/VulnScanner)** | Finds open ports, fingerprints services with nmap, and flags known CVEs from version strings | Python, Nmap |
+| **[network-vuln-scanner](https://github.com/aayan0620/network-vuln-scanner)** | Fingerprints services with Nmap, flags known CVEs and risky exposures, and writes risk-scored reports | Python, Nmap |
+| **[ransomware-recovery-sim](https://github.com/aayan0620/ransomware-recovery-sim)** | Safe ransomware simulator that tests backup, restore and detection strategies in a sandbox | Python |
+| **[content-moderation-cnn](https://github.com/aayan0620/content-moderation-cnn)** | CNN image classifier inside a policy-driven moderation pipeline with an audit log and HTTP API | Python, PyTorch |
 | **[port-scanner](https://github.com/aayan0620/port-scanner)** | Multithreaded TCP port scanner | Python |
 | **[subdomain-scanner](https://github.com/aayan0620/subdomain-scanner)** | Discovers subdomains of a target domain for recon | Python |
 
